@@ -10,7 +10,7 @@ import './index.css';
 
 const queryClient = new QueryClient();
 
-const asset = (name: string) => `/assets/${name}`;
+const asset = (name: string) => `${import.meta.env.BASE_URL}assets/${name}`;
 const heroImage = asset('ChatGPT_Image_27_de_ago._de_2026,_23_45_57_(1)_1787889125325.webp');
 const previewImages = [
   asset('ChatGPT_Image_27_de_ago._de_2026,_23_45_57_(2)_1787889125326.webp'),
@@ -19,10 +19,14 @@ const previewImages = [
   asset('ChatGPT_Image_27_de_ago._de_2026,_23_45_58_(5)_1787889125324.webp'),
   asset('ChatGPT_Image_27_de_ago._de_2026,_23_45_58_(6)_1787889125324.webp'),
   asset('ChatGPT_Image_27_de_ago._de_2026,_23_45_58_(7)_1787889125324.webp'),
-];
-const testimonialImages = [1, 2, 3, 4, 5].map((number) =>
-  asset(`img_0136_(${number})_${number === 1 || number === 4 ? '1787889132962' : '1787889132961'}.webp`),
-);
+].filter(Boolean);
+const testimonialImages = [
+  asset('img_0136_(1)_1787889132962.webp'),
+  asset('img_0136_(2)_1787889132961.webp'),
+  asset('img_0136_(3)_1787889132961.webp'),
+  asset('img_0136_(4)_1787889132962.webp'),
+  asset('img_0136_(5)_1787889132962.webp'),
+].filter(Boolean);
 const professorImage = asset('Gemini_Generated_Image_27uz3827uz3827uz_1787889139957.webp');
 
 function useInfiniteRail(length: number, autoplay: boolean) {
@@ -137,13 +141,22 @@ function useInfiniteRail(length: number, autoplay: boolean) {
 type RailProps = { images: string[]; testimonials?: boolean };
 
 function SwipeRail({ images, testimonials = false }: RailProps) {
-  const rail = useInfiniteRail(images.length, !testimonials);
-  const clones = [images[images.length - 1], ...images, images[0]];
-  const activeDot = (rail.index - 1 + images.length) % images.length;
+  const [validImages, setValidImages] = useState(() => images.filter(Boolean));
+  const removeImage = useCallback((src: string) => {
+    setValidImages((current) => current.filter((image) => image !== src));
+  }, []);
+  const rail = useInfiniteRail(validImages.length, !testimonials);
+  const clones = validImages.length > 0
+    ? [validImages[validImages.length - 1], ...validImages, validImages[0]]
+    : [];
+  const activeDot = validImages.length > 0
+    ? (rail.index - 1 + validImages.length) % validImages.length
+    : 0;
   const trackStyle: CSSProperties = {
     transform: rail.slideWidth ? `translate3d(${-(rail.index * rail.slideWidth) + rail.dragOffset}px, 0, 0)` : undefined,
     transition: rail.transition ? 'transform 680ms ease-in-out' : 'none',
   };
+  if (validImages.length === 0) return null;
   return (
     <div className={`rail-wrap ${testimonials ? 'testimonial-rail' : 'preview-rail'}`}>
       <div
@@ -163,9 +176,13 @@ function SwipeRail({ images, testimonials = false }: RailProps) {
             <div className={`rail-slide ${testimonials ? 'testimonial-slide' : 'preview-slide'}`} key={`${image}-${itemIndex}`}>
               <img
                 src={image}
-                alt={testimonials ? `Depoimento ${itemIndex === 0 ? images.length : itemIndex > images.length ? 1 : itemIndex}` : `Prévia da página ${itemIndex === 0 ? images.length : itemIndex > images.length ? 1 : itemIndex}`}
+                alt={testimonials ? `Depoimento ${itemIndex === 0 ? validImages.length : itemIndex > validImages.length ? 1 : itemIndex}` : `Prévia da página ${itemIndex === 0 ? validImages.length : itemIndex > validImages.length ? 1 : itemIndex}`}
                 loading="lazy"
                 draggable={false}
+                onError={(event) => {
+                  event.currentTarget.style.display = 'none';
+                  removeImage(image);
+                }}
                 data-testid={`${testimonials ? 'img-testimonial' : 'img-preview'}-${itemIndex}`}
               />
             </div>
@@ -179,7 +196,7 @@ function SwipeRail({ images, testimonials = false }: RailProps) {
         <ChevronRight aria-hidden="true" size={22} />
       </button>
       <div className="rail-controls" aria-label="Indicadores do carrossel">
-        {images.map((_, dotIndex) => (
+        {validImages.map((_, dotIndex) => (
           <button
             className={`rail-dot ${dotIndex === activeDot ? 'active' : ''}`}
             type="button"

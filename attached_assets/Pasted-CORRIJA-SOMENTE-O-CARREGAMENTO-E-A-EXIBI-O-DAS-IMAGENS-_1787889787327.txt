@@ -1,0 +1,142 @@
+CORRIJA SOMENTE O CARREGAMENTO E A EXIBIÇÃO DAS IMAGENS DOS CARROSSÉIS DA PÁGINA ATUAL.
+
+NÃO altere:
+- copy
+- cores
+- preços
+- estrutura das demais seções
+- imagens corretas já existentes
+- textos dos depoimentos
+- bônus
+- hero
+- professor
+- FAQ
+
+O problema atual é que alguns slides estão exibindo uma grande área branca e, em alguns casos, aparece apenas o texto alternativo como “Depoimento 5”.
+
+Isso NÃO pode acontecer.
+
+==================================================
+1. VALIDAR TODAS AS IMAGENS ANTES DE RENDERIZAR
+==================================================
+
+Revise os arrays/listas de imagens usados em:
+
+1. carrossel de depoimentos
+2. carrossel de prévias do produto
+
+Cada slide só deve ser renderizado se possuir um src de imagem válido.
+
+NÃO criar slide para:
+- src vazio
+- undefined
+- null
+- caminho inexistente
+- arquivo que não foi importado
+- placeholder sem imagem
+
+Se determinada imagem ainda não existir, NÃO mostrar um grande espaço branco.
+
+Simplesmente não renderize aquele slide até existir uma imagem válida.
+
+==================================================
+2. NÃO MOSTRAR ALT TEXT COMO CONTEÚDO VISUAL
+==================================================
+
+O atributo alt deve continuar existindo por acessibilidade.
+
+Porém, caso a imagem falhe, não quero que apareça:
+
+“Depoimento 5”
+“Depoimento 4”
+ou qualquer texto solto dentro de uma grande área branca.
+
+Criar tratamento de erro.
+
+Em caso de falha:
+
+- esconder apenas o slide com problema
+OU
+- remover o item da lista visual
+
+NÃO criar caixa branca gigante.
+
+==================================================
+3. IMPORTAÇÃO CORRETA DOS ARQUIVOS
+==================================================
+
+Verifique se as imagens estão sendo importadas corretamente no projeto.
+
+Não usar caminhos frágeis ou inventados.
+
+Se os arquivos estiverem dentro de src/assets, importar corretamente.
+
+Se estiverem em public, utilizar o caminho correto.
+
+Centralizar os dados em arrays claros, por exemplo conceitualmente:
+
+testimonialImages = [
+  imagem1,
+  imagem2,
+  imagem3,
+  imagem4,
+  imagem5
+].filter(Boolean)
+
+previewImages = [
+  preview1,
+  preview2,
+  preview3,
+  preview4,
+  preview5,
+  preview6
+].filter(Boolean)
+
+Não depender de índices de arquivos inexistentes.
+
+==================================================
+4. DIMENSÕES DOS SLIDES
+==================================================
+
+As imagens não devem criar containers gigantes vazios.
+
+Utilizar:
+
+width: 100%;
+height: auto;
+object-fit: contain;
+
+Todos os containers devem possuir proporção coerente com a imagem.
+
+Não utilizar alturas fixas exageradas.
+
+Não utilizar min-height que gere uma área branca enorme quando a imagem falhar.
+
+==================================================
+5. BORDAS
+==================================================
+
+Todas as imagens dos dois carrosséis devem ter:
+
+border-radius: 10px;
+
+Sem:
+- border artificial
+- outline
+- ring
+- box-shadow exagerado
+
+==================================================
+6. TESTE FINAL
+==================================================
+
+Confirme que:
+
+- nenhum slide vazio aparece
+- nenhum texto “Depoimento X” aparece sozinho
+- nenhuma área branca gigante aparece
+- nenhuma imagem quebrada aparece
+- somente imagens válidas entram no carrossel
+- não existe espaço reservado para imagens inexistentes
+
+Faça SOMENTE estas correções.
