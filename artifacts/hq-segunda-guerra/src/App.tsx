@@ -28,10 +28,12 @@ const testimonialImages = [
   asset('img_0136_(5)_1787889132962.webp'),
 ].filter(Boolean);
 const professorImage = asset('Gemini_Generated_Image_27uz3827uz3827uz_1787889139957.webp');
+const basicCheckoutUrl = 'https://pay.lowify.com.br/checkout.php?product_id=1SWsRZ';
+const completeCheckoutUrl = 'https://pay.lowify.com.br/go.php?offer=6wz9fns';
 
 function useInfiniteRail(length: number, autoplay: boolean) {
   const viewportRef = useRef<HTMLDivElement>(null);
-  const [index, setIndex] = useState(1);
+  const [index, setIndex] = useState(length);
   const [slideWidth, setSlideWidth] = useState(0);
   const [dragOffset, setDragOffset] = useState(0);
   const [transition, setTransition] = useState(true);
@@ -59,6 +61,11 @@ function useInfiniteRail(length: number, autoplay: boolean) {
     };
   }, [measure]);
 
+  useEffect(() => {
+    if (length === 0) return;
+    setIndex((current) => current >= length && current < length * 2 ? current : length);
+  }, [length]);
+
   const scheduleResume = useCallback(() => {
     window.clearTimeout(resumeTimer.current);
     resumeTimer.current = window.setTimeout(() => setPaused(false), 4800);
@@ -82,13 +89,13 @@ function useInfiniteRail(length: number, autoplay: boolean) {
   }, [autoplay, goTo, index, paused]);
 
   const onTransitionEnd = useCallback(() => {
-    if (index === 0) {
+    if (index < length) {
       setTransition(false);
-      setIndex(length);
+      setIndex(index + length);
       requestAnimationFrame(() => setTransition(true));
-    } else if (index === length + 1) {
+    } else if (index >= length * 2) {
       setTransition(false);
-      setIndex(1);
+      setIndex(index - length);
       requestAnimationFrame(() => setTransition(true));
     }
   }, [index, length]);
@@ -147,10 +154,10 @@ function SwipeRail({ images, testimonials = false }: RailProps) {
   }, []);
   const rail = useInfiniteRail(validImages.length, !testimonials);
   const clones = validImages.length > 0
-    ? [validImages[validImages.length - 1], ...validImages, validImages[0]]
+    ? [...validImages, ...validImages, ...validImages]
     : [];
   const activeDot = validImages.length > 0
-    ? (rail.index - 1 + validImages.length) % validImages.length
+    ? rail.index % validImages.length
     : 0;
   const trackStyle: CSSProperties = {
     transform: rail.slideWidth ? `translate3d(${-(rail.index * rail.slideWidth) + rail.dragOffset}px, 0, 0)` : undefined,
@@ -180,6 +187,7 @@ function SwipeRail({ images, testimonials = false }: RailProps) {
                 loading="lazy"
                 draggable={false}
                 onError={(event) => {
+                  event.currentTarget.alt = '';
                   event.currentTarget.style.display = 'none';
                   removeImage(image);
                 }}
@@ -201,7 +209,7 @@ function SwipeRail({ images, testimonials = false }: RailProps) {
             className={`rail-dot ${dotIndex === activeDot ? 'active' : ''}`}
             type="button"
             key={dotIndex}
-            onClick={() => { rail.pauseForInteraction(); rail.goTo(dotIndex + 1); }}
+            onClick={() => { rail.pauseForInteraction(); rail.goTo(dotIndex + validImages.length); }}
             aria-label={`Ir para ${testimonials ? 'depoimento' : 'página'} ${dotIndex + 1}`}
             aria-current={dotIndex === activeDot ? 'true' : undefined}
             data-testid={`${testimonials ? 'button-testimonial-dot' : 'button-preview-dot'}-${dotIndex}`}
@@ -266,7 +274,7 @@ function SalesPage() {
           <h1 id="hero-title"> <span className="accent">A Segunda Guerra Mundial</span> em Quadrinhos com <span className="accent">+250 Páginas Ilustradas</span> Para Entender Como o Mundo Entrou em Guerra e Como Tudo Terminou</h1>
           <p className="hero-copy">Uma HQ digital completa para acompanhar Hitler, Pearl Harbor, Stalingrado, Dia D, Hiroshima e os principais acontecimentos de 1939 a 1945 — tudo explicado em uma narrativa visual fácil de seguir, sem se perder em datas e fatos soltos.</p>
           <img className="hero-product" src={heroImage} alt="A Segunda Guerra Mundial Contada em Quadrinhos" fetchPriority="high" data-testid="img-hero-product" />
-          <a className="hero-cta" id="cta-hero" href="#checkout-completo" data-testid="link-cta-hero">QUERO MINHA HQ EM QUADRINHOS ↓</a>
+          <a className="hero-cta" id="cta-hero" href={completeCheckoutUrl} data-testid="link-cta-hero">QUERO MINHA HQ EM QUADRINHOS ↓</a>
           <p className="microcopy">Acesso digital imediato • Leia no celular, tablet ou computador</p>
         </div>
       </section>
@@ -326,7 +334,7 @@ function SalesPage() {
                 <li className="not-included"><span className="feature-marker">Não incluso</span><span>Linha do Tempo 1933–1945</span></li>
                 <li className="not-included"><span className="feature-marker">Não incluso</span><span>O Brasil na Segunda Guerra Mundial</span></li>
               </ul>
-              <a className="plan-cta" id="cta-basico" href="#checkout-basico" data-testid="link-cta-basico">QUERO O PLANO BÁSICO</a>
+               <a className="plan-cta" id="cta-basico" href={basicCheckoutUrl} data-testid="link-cta-basico">QUERO O PLANO BÁSICO</a>
             </article>
 
             <article className="plan-card complete" id="checkout-completo" data-testid="card-plan-complete">
@@ -351,7 +359,7 @@ function SalesPage() {
                   <li><span className="feature-marker">Incluído</span><span>O Brasil na Segunda Guerra Mundial</span></li>
                 </ul>
               </div>
-              <a className="plan-cta" id="cta-completo" href="#checkout-completo" data-testid="link-cta-completo">QUERO O PLANO COMPLETO</a>
+               <a className="plan-cta" id="cta-completo" href={completeCheckoutUrl} data-testid="link-cta-completo">QUERO O PLANO COMPLETO</a>
             </article>
           </div>
         </div>
@@ -398,7 +406,7 @@ function SalesPage() {
         <div className="container">
           <h2 id="final-title">Veja a Segunda Guerra Mundial como uma única história.</h2>
           <p>Acompanhe os acontecimentos na ordem certa e descubra como decisões, batalhas e personagens se conectaram entre 1939 e 1945.</p>
-          <a className="final-cta" id="cta-final" href="#checkout-completo" data-testid="link-cta-final">QUERO ACESSAR A HQ COMPLETA</a>
+           <a className="final-cta" id="cta-final" href={completeCheckoutUrl} data-testid="link-cta-final">QUERO ACESSAR A HQ COMPLETA</a>
         </div>
       </section>
 

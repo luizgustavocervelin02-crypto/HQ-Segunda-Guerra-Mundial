@@ -1,0 +1,325 @@
+FAÇA SOMENTE OS AJUSTES FINAIS NA LANDING PAGE ATUAL.
+
+NÃO recrie a página do zero.
+NÃO altere a copy.
+NÃO altere as imagens.
+NÃO altere as cores.
+NÃO altere a estrutura das seções.
+NÃO altere os textos dos planos.
+NÃO altere bônus, professor ou FAQ.
+NÃO gere nenhuma nova imagem.
+
+Quero corrigir APENAS:
+
+1. o espaço branco dos carrosséis
+2. o loop infinito dos carrosséis
+3. os links reais dos botões de checkout
+
+==================================================
+1. CORREÇÃO DEFINITIVA DO ESPAÇO BRANCO DOS CARROSSÉIS
+==================================================
+
+Atualmente tanto o carrossel das prévias do produto quanto o carrossel de depoimentos exibem um espaço branco vazio quando o usuário navega ou quando o carrossel chega ao final.
+
+ISSO NÃO PODE ACONTECER.
+
+Quero uma correção definitiva.
+
+O comportamento correto deve ser:
+
+- nunca existir área branca entre slides
+- nunca existir “fim físico” visível da trilha
+- nunca aparecer vazio antes de voltar ao começo
+- nunca existir track menor do que o necessário
+- nunca existir slide fantasma vazio
+- nunca existir item com src vazio renderizado
+
+==================================================
+2. REGRA TÉCNICA PARA OS DOIS CARROSSÉIS
+==================================================
+
+Revise os dois carrosséis:
+
+A. carrossel da seção “Veja uma prévia dos quadrinhos que você vai receber”
+B. carrossel da seção de depoimentos
+
+Os dois precisam usar uma implementação estável e sem espaços vazios.
+
+Se Embla já estiver no projeto, use Embla corretamente.
+Se já houver outra lib estável e funcionando, pode manter.
+Mas o importante é:
+
+- loop infinito real
+- sem áreas brancas
+- sem salto brusco
+- sem reset visível
+- sem track quebrado
+
+==================================================
+3. NÃO RENDERIZAR SLIDES INVÁLIDOS
+==================================================
+
+Antes de montar qualquer carrossel, filtrar os itens.
+
+Exemplo conceitual:
+
+images.filter(Boolean)
+
+ou equivalente.
+
+NÃO renderizar slides com:
+- undefined
+- null
+- string vazia
+- src inexistente
+- import quebrado
+
+Se algum item estiver inválido, simplesmente removê-lo do carrossel.
+
+Não deixar espaço reservado para item inválido.
+
+==================================================
+4. REMOVER CAUSA DO ESPAÇO BRANCO
+==================================================
+
+Revisar a estrutura do viewport e do track.
+
+Quero que o track do carrossel sempre tenha largura suficiente para sustentar o loop.
+
+Se necessário, usar clones internos técnicos dos slides para manter a continuidade.
+
+Exemplo conceitual permitido:
+
+1 2 3 4 5 6 1 2 3 4 5 6
+
+mas isso deve ser invisível para o usuário.
+
+Não pode haver:
+- espaço entre o último e o primeiro
+- track com largura insuficiente
+- translate incorreto
+- margin final extra
+- padding final sobrando
+- width fixa quebrando em mobile
+
+==================================================
+5. CARROSSEL DAS PRÉVIAS DO PRODUTO
+==================================================
+
+Manter as 6 imagens na ordem cronológica já definida.
+
+O carrossel das prévias deve continuar com:
+
+- loop infinito real
+- movimento da direita para a esquerda
+- autoplay suave
+- drag e swipe funcionando
+- sem área branca no final
+- sem reset visível
+
+IMPORTANTE:
+
+Esse carrossel NÃO pode ser um slider estático.
+
+Quero que ele continue parecendo uma esteira/carrossel dinâmico.
+
+Mas agora sem bug.
+
+Se for necessário diminuir um pouco a largura visível de cada slide para evitar quebra, pode ajustar.
+
+==================================================
+6. CARROSSEL DE DEPOIMENTOS
+==================================================
+
+O carrossel de depoimentos também precisa ficar em loop infinito real.
+
+Comportamento correto:
+
+1 → 2 → 3 → 4 → 5 → 1
+e no sentido contrário:
+1 ← 5 ← 4 ← 3...
+
+Sem espaço branco.
+Sem tela vazia.
+Sem alt text aparecendo sozinho.
+Sem reset brusco.
+
+Manter:
+- swipe no mobile
+- drag no desktop
+- seta esquerda funcional
+- seta direita funcional
+- dots funcionais
+
+Se autoplay estiver causando qualquer instabilidade, remover autoplay dos depoimentos e priorizar:
+- loop estável
+- setas
+- swipe
+- zero bugs
+
+==================================================
+7. LARGURA E LAYOUT DOS SLIDES
+==================================================
+
+Revisar flex-basis / widths dos slides para evitar que o carrossel “acabe” antes do viewport.
+
+Usar largura responsiva e consistente.
+
+Não usar cálculos frágeis baseados em pixels fixos.
+
+Não deixar o último slide encostar num vazio.
+
+Não deixar o viewport maior do que a largura efetiva do track.
+
+Evitar:
+- gap extra no fim
+- margin-right sobrando no último item
+- first/last item com estilo diferente
+- justify-content que distribua espaço vazio
+
+O track deve ser contínuo.
+
+==================================================
+8. OVERFLOW
+==================================================
+
+O viewport dos carrosséis deve usar:
+
+overflow: hidden;
+
+A página inteira NÃO pode ganhar scroll horizontal.
+
+Garantir que:
+- apenas os carrosséis se movimentem internamente
+- a página inteira não deslize para um espaço vazio lateral
+
+==================================================
+9. IMAGENS
+==================================================
+
+Preservar todas as imagens atuais.
+
+Não trocar nenhuma.
+
+Continuar com:
+- object-fit: contain
+- width: 100%
+- height: auto
+- bordas levemente arredondadas
+
+Sem bordas estranhas.
+Sem contornos artificiais.
+Sem box-shadow exagerado.
+
+==================================================
+10. RESPONSIVIDADE
+==================================================
+
+Testar especialmente:
+
+360px
+375px
+390px
+414px
+430px
+768px
+1024px
+desktop largo
+
+Confirmar que em todas:
+
+- não existe espaço branco no final do carrossel
+- não existe slide vazio
+- swipe funciona
+- setas funcionam
+- loop funciona
+- não há quebra visual
+
+==================================================
+11. LINKS REAIS DOS PLANOS
+==================================================
+
+Atualizar os botões com os links reais abaixo.
+
+--------------------------------------------------
+PLANO BÁSICO
+--------------------------------------------------
+
+Botão:
+QUERO O PLANO BÁSICO
+
+Link correto:
+https://pay.lowify.com.br/checkout.php?product_id=1SWsRZ
+
+Aplicar esse link no CTA do plano básico.
+
+--------------------------------------------------
+PLANO COMPLETO
+--------------------------------------------------
+
+Botões:
+QUERO O PLANO COMPLETO
+QUERO MINHA HQ EM QUADRINHOS ↓
+QUERO ACESSAR A HQ COMPLETA
+
+Todos os CTAs principais do plano completo/oferta principal devem apontar para:
+
+https://pay.lowify.com.br/go.php?offer=6wz9fns
+
+Ou seja:
+
+- CTA do hero → plano completo
+- CTA do card do plano completo → plano completo
+- CTA final → plano completo
+
+Todos esses devem ir para:
+https://pay.lowify.com.br/go.php?offer=6wz9fns
+
+==================================================
+12. ABERTURA DOS LINKS
+==================================================
+
+Os links podem abrir na mesma aba.
+
+Não precisa abrir em nova janela, a menos que o projeto já use isso como padrão.
+
+==================================================
+13. CHECKLIST FINAL OBRIGATÓRIO
+==================================================
+
+Antes de finalizar, valide:
+
+[ ] nenhum espaço branco aparece no carrossel das prévias
+[ ] nenhum espaço branco aparece no carrossel dos depoimentos
+[ ] nenhum slide vazio é renderizado
+[ ] nenhum alt text aparece como conteúdo visual
+[ ] loop infinito funciona nas prévias
+[ ] loop infinito funciona nos depoimentos
+[ ] carrossel das prévias continua indo da direita para a esquerda
+[ ] swipe funciona no mobile
+[ ] drag funciona no desktop
+[ ] seta esquerda dos depoimentos funciona
+[ ] seta direita dos depoimentos funciona
+[ ] dots continuam funcionando
+[ ] nenhuma imagem foi trocada
+[ ] nenhuma imagem foi cortada
+[ ] a página não ganhou scroll horizontal
+[ ] botão do plano básico usa https://pay.lowify.com.br/checkout.php?product_id=1SWsRZ
+[ ] CTA do hero usa https://pay.lowify.com.br/go.php?offer=6wz9fns
+[ ] botão do plano completo usa https://pay.lowify.com.br/go.php?offer=6wz9fns
+[ ] CTA final usa https://pay.lowify.com.br/go.php?offer=6wz9fns
+
+==================================================
+14. RESULTADO FINAL ESPERADO
+==================================================
+
+Quero que os dois carrosséis fiquem visualmente contínuos, profissionais e sem qualquer espaço branco.
+
+Ao navegar:
+- o conteúdo deve sempre continuar naturalmente
+- nunca deve parecer que o carrossel “acabou”
+- nunca deve aparecer vazio antes de reiniciar
+
+E os botões devem estar com os links reais já aplicados.
+
+Faça SOMENTE esses ajustes finais.
