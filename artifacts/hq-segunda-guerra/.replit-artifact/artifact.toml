@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Segunda Guerra Mundial em Quadrinhos"
+description = "Landing page de vendas mobile-first para a HQ digital ilustrada sobre a Segunda Guerra Mundial, com prévias, bônus, planos e carrosséis interativos."
+version = "1.0.0"
+id = "artifacts/hq-segunda-guerra"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18423
+
+[services.development]
+run = "pnpm --filter @workspace/hq-segunda-guerra run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/hq-segunda-guerra", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/hq-segunda-guerra/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18423"
+BASE_PATH = "/"

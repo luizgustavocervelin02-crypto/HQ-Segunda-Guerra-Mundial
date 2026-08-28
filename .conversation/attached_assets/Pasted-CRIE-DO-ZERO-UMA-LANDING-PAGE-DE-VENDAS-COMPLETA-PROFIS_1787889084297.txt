@@ -1,0 +1,1742 @@
+CRIE DO ZERO UMA LANDING PAGE DE VENDAS COMPLETA, PROFISSIONAL, RESPONSIVA, MOBILE-FIRST E OTIMIZADA PARA CONVERSÃO PARA O PRODUTO DIGITAL:
+
+“A SEGUNDA GUERRA MUNDIAL CONTADA EM QUADRINHOS”
+
+==================================================
+OBJETIVO DO PROJETO
+==================================================
+
+Quero uma página de vendas low ticket extremamente visual, objetiva e focada em conversão.
+
+A página deve transmitir:
+
+DOCUMENTÁRIO HISTÓRICO PREMIUM
++
+GRAPHIC NOVEL
++
+EDITORA HISTÓRICA
++
+PRODUTO DIGITAL DE ALTO VALOR PERCEBIDO
+
+A estrutura comercial obrigatória será:
+
+1. Barra superior com oferta/data atual
+2. Hero extremamente compacto
+3. Imagem principal do produto
+4. CTA
+5. Prévia das páginas internas em carrossel
+6. Prova social / depoimentos em carrossel
+7. Bônus
+8. Plano Básico x Plano Completo
+9. Professor Erasto
+10. FAQ
+11. CTA final
+12. Rodapé
+
+IMPORTANTE:
+
+A página deve ser construída MOBILE-FIRST.
+
+A maior prioridade é funcionar perfeitamente em celulares entre:
+
+360px
+375px
+390px
+393px
+414px
+430px
+
+==================================================
+REGRA ABSOLUTA SOBRE IMAGENS
+==================================================
+
+NÃO GERE NENHUMA IMAGEM.
+
+NÃO utilize IA para criar imagens.
+
+NÃO busque imagens na internet.
+
+NÃO utilize Unsplash.
+
+NÃO utilize banco de imagens.
+
+NÃO utilize imagens aleatórias da Segunda Guerra Mundial.
+
+Todas as imagens principais do produto já foram produzidas.
+
+Use SOMENTE os arquivos indicados neste prompt.
+
+Se algum arquivo não estiver disponível:
+
+NÃO substitua por outra imagem.
+
+Mantenha um placeholder claramente identificado.
+
+==================================================
+MAPEAMENTO EXATO DAS IMAGENS
+==================================================
+
+Cada arquivo possui UM ÚNICO destino.
+
+NÃO misturar.
+
+NÃO inverter.
+
+NÃO reorganizar automaticamente.
+
+--------------------------------------------------
+HERO
+--------------------------------------------------
+
+ARQUIVO:
+
+a_segunda_guerra_em_quadrinhos.png
+
+DESTINO:
+
+Imagem principal da primeira dobra.
+
+Usar SOMENTE no HERO.
+
+--------------------------------------------------
+PRÉVIA 01
+--------------------------------------------------
+
+ARQUIVO:
+
+o_caminho_para_a_guerra.png
+
+POSIÇÃO:
+
+primeira página do carrossel.
+
+--------------------------------------------------
+PRÉVIA 02
+--------------------------------------------------
+
+ARQUIVO:
+
+1940_a_guerra_se_espalha.png
+
+POSIÇÃO:
+
+segunda página.
+
+--------------------------------------------------
+PRÉVIA 03
+--------------------------------------------------
+
+ARQUIVO:
+
+1941_o_conflito_se_torna_mundial.png
+
+POSIÇÃO:
+
+terceira página.
+
+--------------------------------------------------
+PRÉVIA 04
+--------------------------------------------------
+
+ARQUIVO:
+
+a_virada_da_guerra_em_quadrinhos.png
+
+POSIÇÃO:
+
+quarta página.
+
+--------------------------------------------------
+PRÉVIA 05
+--------------------------------------------------
+
+ARQUIVO:
+
+1944_a_libertação_da_europa.png
+
+Se caracteres acentuados criarem problema, aceitar também:
+
+1944_a_libertacao_da_europa.png
+
+POSIÇÃO:
+
+quinta página.
+
+--------------------------------------------------
+PRÉVIA 06
+--------------------------------------------------
+
+ARQUIVO:
+
+1945_o_fim_da_guerra_mundial.png
+
+POSIÇÃO:
+
+sexta página.
+
+--------------------------------------------------
+BÔNUS 01
+--------------------------------------------------
+
+ARQUIVO:
+
+atlas_visual_da_segunda_guerra_mundial.png
+
+DESTINO:
+
+card “Atlas Visual da Segunda Guerra Mundial”.
+
+--------------------------------------------------
+BÔNUS 02
+--------------------------------------------------
+
+ARQUIVO:
+
+linha_do_tempo_da_segunda_guerra_mundial.png
+
+DESTINO:
+
+card “Linha do Tempo Completa — 1933 a 1945”.
+
+--------------------------------------------------
+BÔNUS 03
+--------------------------------------------------
+
+ARQUIVO:
+
+o_brasil_na_segunda_guerra_mundial.png
+
+DESTINO:
+
+card “O Brasil na Segunda Guerra Mundial”.
+
+==================================================
+TRATAMENTO GLOBAL DAS IMAGENS
+==================================================
+
+IMPORTANTE:
+
+Na versão anterior apareceram bordas e molduras estranhas nas imagens.
+
+NÃO repetir esse problema.
+
+Nenhuma imagem deve receber:
+
+border artificial
+outline
+ring
+stroke
+moldura automática
+background visível atrás
+padding simulando borda
+box-shadow forte
+
+Usar como comportamento padrão:
+
+border: none;
+outline: none;
+box-shadow: none;
+background: transparent;
+width: 100%;
+height: auto;
+object-fit: contain;
+
+PORÉM:
+
+quero os cantos LEVEMENTE arredondados.
+
+Utilizar:
+
+HERO:
+border-radius: 10px a 12px
+
+PÁGINAS INTERNAS:
+border-radius: 8px
+
+BÔNUS:
+border-radius: 8px
+
+DEPOIMENTOS:
+border-radius: 10px
+
+FOTO DO PROFESSOR:
+border-radius: 12px
+
+Não exagerar no arredondamento.
+
+Não transformar imagens em cards.
+
+Essa regra deve ser GLOBAL para que novas imagens adicionadas futuramente também não ganhem bordas estranhas.
+
+==================================================
+IDENTIDADE VISUAL
+==================================================
+
+Quero uma estética histórica sofisticada.
+
+NÃO quero:
+
+site militar exagerado
+game
+página cheia de explosões
+estética infantil
+página totalmente preta
+vermelho excessivo
+efeitos chamativos de infoproduto genérico
+
+PALETA:
+
+Fundo principal:
+#F8F7F3
+
+Branco:
+#FFFFFF
+
+Texto:
+#181818
+
+Texto secundário:
+#5C5C5C
+
+Vermelho histórico:
+#A32724
+
+Verde CTA:
+#078C58
+
+Verde escuro:
+#315D45
+
+Dourado envelhecido:
+#B18A4C
+
+Bege:
+#EEE8DC
+
+Borda de cards:
+#E2DDD3
+
+Grafite:
+#202321
+
+Rodapé:
+#161817
+
+==================================================
+TIPOGRAFIA
+==================================================
+
+HERO:
+
+usar fonte sans-serif moderna e forte:
+
+Poppins
+Montserrat
+ou Inter
+
+Preferência:
+Poppins
+
+Headline:
+
+font-weight:
+800 ou 900
+
+letter-spacing levemente negativo.
+
+Textos:
+
+Inter ou DM Sans.
+
+Títulos internos podem utilizar discretamente uma fonte editorial, desde que a legibilidade continue excelente.
+
+==================================================
+SEÇÃO 01 — BARRA SUPERIOR
+==================================================
+
+Criar barra compacta no topo.
+
+Fundo:
+
+#A32724
+
+Texto branco.
+
+Altura mobile:
+
+42px a 48px.
+
+Texto:
+
+OFERTA ESPECIAL DE HOJE • DD/MM/AAAA
+
+A DATA PRECISA SER DINÂMICA.
+
+Utilizar a data LOCAL do dispositivo do visitante.
+
+Exemplo:
+
+se o visitante entrar em 28/08/2026:
+
+OFERTA ESPECIAL DE HOJE • 28/08/2026
+
+Usar formato brasileiro:
+
+DD/MM/YYYY
+
+NÃO usar contador falso.
+
+NÃO usar data fixa.
+
+NÃO escrever que “expira hoje”.
+
+==================================================
+SEÇÃO 02 — HERO
+==================================================
+
+A PRIMEIRA DOBRA É PRIORIDADE MÁXIMA.
+
+Quero que em aproximadamente 390x844 o visitante consiga visualizar:
+
+BARRA
++
+HEADLINE
++
+SUBHEADLINE
++
+PARTE SIGNIFICATIVA DA IMAGEM
++
+CTA
+
+com pouquíssima ou nenhuma rolagem.
+
+NÃO adicionar eyebrow.
+
+NÃO adicionar texto antes da headline.
+
+NÃO adicionar segundo parágrafo.
+
+NÃO criar grandes margens.
+
+--------------------------------------------------
+HEADLINE
+--------------------------------------------------
+
+Texto:
+
+A Segunda Guerra Mundial em Quadrinhos com +250 Páginas Ilustradas Para Entender Como o Mundo Entrou em Guerra e Como Tudo Terminou
+
+Destacar:
+
+“A Segunda Guerra Mundial”
+
+em:
+
+#A32724
+
+Destacar:
+
+“+250 Páginas Ilustradas”
+
+em:
+
+#A32724
+
+Restante:
+
+#181818
+
+MOBILE:
+
+font-size:
+clamp(22px, 5.6vw, 27px)
+
+font-weight:
+800
+
+line-height:
+1.04 a 1.08
+
+letter-spacing:
+-0.5px
+
+width:
+96%
+
+Não inserir quebras manuais desnecessárias.
+
+Deixar o navegador distribuir as linhas naturalmente.
+
+DESKTOP:
+
+font-size:
+38px a 44px
+
+max-width:
+900px
+
+--------------------------------------------------
+SUBHEADLINE
+--------------------------------------------------
+
+Usar somente este parágrafo:
+
+Uma HQ digital completa para acompanhar Hitler, Pearl Harbor, Stalingrado, Dia D, Hiroshima e os principais acontecimentos de 1939 a 1945 — tudo explicado em uma narrativa visual fácil de seguir, sem se perder em datas e fatos soltos.
+
+MOBILE:
+
+font-size:
+15px a 16px
+
+line-height:
+1.35 a 1.42
+
+max-width:
+95%
+
+margin-top:
+10px
+
+margin-bottom:
+10px
+
+DESKTOP:
+
+18px a 20px
+
+max-width:
+820px
+
+==================================================
+IMAGEM PRINCIPAL
+==================================================
+
+Usar:
+
+a_segunda_guerra_em_quadrinhos.png
+
+IMEDIATAMENTE abaixo da subheadline.
+
+Não colocar nenhum texto entre subheadline e imagem.
+
+Mobile:
+
+max-height:
+270px a 310px
+
+width:
+90% a 94%
+
+object-fit:
+contain
+
+border-radius:
+10px
+
+margin-top:
+2px
+
+margin-bottom:
+8px
+
+Carregamento prioritário.
+
+Não aplicar lazy loading agressivo.
+
+DESKTOP:
+
+max-width:
+500px a 540px
+
+height:
+auto
+
+==================================================
+CTA HERO
+==================================================
+
+Texto:
+
+QUERO MINHA HQ EM QUADRINHOS ↓
+
+Fundo:
+
+#078C58
+
+Texto branco.
+
+Mobile:
+
+width:
+88% a 92%
+
+height:
+48px a 52px
+
+font-size:
+15px a 16px
+
+font-weight:
+700
+
+border-radius:
+9px
+
+ID:
+
+cta-hero
+
+Link provisório:
+
+#checkout-completo
+
+Microcopy:
+
+Acesso digital imediato • Leia no celular, tablet ou computador
+
+Fonte mobile:
+
+12px a 13px
+
+==================================================
+SEÇÃO 03 — PRÉVIA DOS QUADRINHOS
+==================================================
+
+Fundo:
+
+#FFFFFF
+
+Título:
+
+Veja uma prévia dos quadrinhos que você vai receber
+
+Destacar:
+
+“prévia dos quadrinhos”
+
+em:
+
+#A32724
+
+Subtexto:
+
+Veja como batalhas, mapas, personagens e acontecimentos são apresentados de forma visual e cronológica.
+
+==================================================
+CARROSSEL DAS PÁGINAS INTERNAS
+==================================================
+
+ESTA PARTE PRECISA SER REFEITA COM MUITO CUIDADO.
+
+Na versão anterior o carrossel mobile ficou bugado.
+
+Quero um carrossel ROBUSTO, ESTÁVEL e realmente funcional.
+
+Se já houver Embla Carousel disponível no projeto, utilizar Embla.
+
+Se não houver, utilizar uma solução React leve e estável.
+
+NÃO construir um carrossel improvisado com posicionamentos frágeis.
+
+==================================================
+ORDEM OBRIGATÓRIA
+==================================================
+
+1.
+o_caminho_para_a_guerra.png
+
+2.
+1940_a_guerra_se_espalha.png
+
+3.
+1941_o_conflito_se_torna_mundial.png
+
+4.
+a_virada_da_guerra_em_quadrinhos.png
+
+5.
+1944_a_libertação_da_europa.png
+
+6.
+1945_o_fim_da_guerra_mundial.png
+
+A ORDEM É CRONOLÓGICA.
+
+NÃO utilizar ordem alfabética.
+
+==================================================
+LOOP INFINITO
+==================================================
+
+O carrossel das páginas internas deve funcionar em:
+
+LOOP INFINITO.
+
+O movimento automático será sempre:
+
+DA DIREITA PARA A ESQUERDA.
+
+Ou seja:
+
+a próxima página entra pela direita
+
+e a página atual sai pela esquerda.
+
+Quando chegar à sexta imagem:
+
+continuar naturalmente para a primeira.
+
+NÃO criar salto visual.
+
+NÃO piscar.
+
+NÃO voltar abruptamente.
+
+Clones internos podem ser usados tecnicamente se necessário, mas jamais podem ser percebidos pelo visitante.
+
+==================================================
+AUTOPLAY
+==================================================
+
+Avançar aproximadamente a cada:
+
+3.5 a 4.5 segundos.
+
+Transição:
+
+550ms a 750ms
+
+easing:
+
+ease-in-out
+
+Movimento suave.
+
+Não utilizar velocidade exagerada.
+
+==================================================
+PAUSA DURANTE INTERAÇÃO
+==================================================
+
+Quando o visitante:
+
+tocar
+arrastar
+usar seta
+colocar mouse sobre o carrossel
+
+pausar o autoplay.
+
+Depois de aproximadamente 4 a 6 segundos sem interação:
+
+retomar automaticamente.
+
+==================================================
+MOBILE — CARROSSEL HQ
+==================================================
+
+Mostrar:
+
+1 página principal grande por vez.
+
+Deixar aproximadamente:
+
+8% a 12%
+
+da próxima imagem aparecendo à direita.
+
+Isso indica visualmente que existe mais conteúdo.
+
+Permitir:
+
+SWIPE PARA ESQUERDA
+→ próxima imagem
+
+SWIPE PARA DIREITA
+→ imagem anterior
+
+A imagem deve acompanhar o dedo DURANTE o gesto.
+
+Não apenas trocar depois que o dedo soltar.
+
+Usar:
+
+touch-action: pan-y;
+
+O carrossel NÃO pode impedir o scroll vertical.
+
+Se o movimento do usuário for predominantemente vertical:
+
+a página deve rolar normalmente.
+
+==================================================
+DESKTOP — CARROSSEL HQ
+==================================================
+
+Mostrar aproximadamente:
+
+3 a 4 páginas simultaneamente.
+
+Dependendo da largura disponível.
+
+Permitir:
+
+drag com mouse
+
+cursor:
+grab
+
+durante drag:
+grabbing
+
+Adicionar setas discretas:
+
+←
+→
+
+As setas devem funcionar.
+
+Não colocar em cima de textos importantes das HQs.
+
+==================================================
+INDICADORES
+==================================================
+
+Adicionar dots discretos:
+
+● ○ ○ ○ ○ ○
+
+O item atual deve ficar destacado.
+
+==================================================
+IMAGENS DO CARROSSEL
+==================================================
+
+Não cortar.
+
+Usar:
+
+object-fit: contain
+
+border-radius:
+8px
+
+border:
+none
+
+box-shadow:
+none
+
+==================================================
+SEÇÃO 04 — DEPOIMENTOS
+==================================================
+
+Fundo:
+
+#F8F7F3
+
+Título:
+
+O que nossos leitores estão dizendo
+
+Subtexto:
+
+Veja a experiência de quem já teve contato com o material.
+
+IMPORTANTE:
+
+NÃO inventar depoimentos.
+
+NÃO inventar pessoas.
+
+NÃO inventar números de compradores.
+
+Utilizar os depoimentos/imagens que eu adicionar posteriormente.
+
+Criar inicialmente slots:
+
+[DEPOIMENTO_01]
+
+[DEPOIMENTO_02]
+
+[DEPOIMENTO_03]
+
+[DEPOIMENTO_04]
+
+[DEPOIMENTO_05]
+
+Permitir adicionar mais depoimentos futuramente sem precisar reprogramar o componente.
+
+==================================================
+CARROSSEL DOS DEPOIMENTOS
+==================================================
+
+A seção de depoimentos PRECISA FUNCIONAR.
+
+Na versão anterior ela ficou sem funcionamento adequado.
+
+Usar componente estável de carousel.
+
+Preferencialmente o mesmo sistema utilizado nas páginas da HQ.
+
+==================================================
+SETAS FUNCIONAIS
+==================================================
+
+Adicionar uma seta claramente clicável do lado esquerdo:
+
+←
+
+e outra do lado direito:
+
+→
+
+Ambas devem funcionar.
+
+ESQUERDA:
+
+volta para o depoimento anterior.
+
+DIREITA:
+
+avança para o próximo depoimento.
+
+Botões:
+
+mínimo 42x42px.
+
+Border-radius:
+50%
+
+background:
+#FFFFFF
+
+border:
+1px solid #E2DDD3
+
+Ícone:
+#181818
+
+Hover desktop:
+
+background:
+#F0ECE4
+
+Adicionar:
+
+aria-label="Depoimento anterior"
+
+aria-label="Próximo depoimento"
+
+==================================================
+MOBILE — DEPOIMENTOS
+==================================================
+
+Mostrar:
+
+1 depoimento principal por vez.
+
+Deixar uma pequena parte do próximo visível.
+
+Permitir swipe.
+
+Arrastar para esquerda:
+
+próximo depoimento.
+
+Arrastar para direita:
+
+depoimento anterior.
+
+O movimento deve acompanhar o dedo.
+
+NÃO bloquear scroll vertical.
+
+As setas devem continuar disponíveis no mobile.
+
+Podem ficar abaixo do carrossel, uma de cada lado dos indicadores.
+
+==================================================
+DESKTOP — DEPOIMENTOS
+==================================================
+
+Mostrar:
+
+2 ou 3 depoimentos simultaneamente.
+
+Setas nas laterais.
+
+Drag com mouse habilitado.
+
+==================================================
+INDICADORES DOS DEPOIMENTOS
+==================================================
+
+Adicionar dots abaixo.
+
+Exemplo:
+
+● ○ ○ ○ ○
+
+Os dots também podem ser clicáveis.
+
+==================================================
+AUTOPLAY DOS DEPOIMENTOS
+==================================================
+
+Para evitar bugs, NÃO é obrigatório autoplay nesta seção.
+
+Priorizar:
+
+ESTABILIDADE
++
+SETAS
++
+SWIPE
++
+DOTS
+
+Se implementar autoplay, usar no máximo:
+
+6 segundos
+
+e sempre pausar durante interação.
+
+Caso exista qualquer conflito:
+
+REMOVER AUTOPLAY DOS DEPOIMENTOS.
+
+As setas e o swipe são prioridade.
+
+==================================================
+SEÇÃO 05 — BÔNUS
+==================================================
+
+Fundo:
+
+#FFFFFF
+
+Selo:
+
+🎁 BÔNUS EXCLUSIVOS PARA VOCÊ
+
+Cor:
+
+#A32724
+
+Título:
+
+Bônus exclusivos inclusos
+
+Subtexto:
+
+Escolha o Plano Completo e leve também estes materiais complementares sem custo adicional.
+
+==================================================
+BÔNUS 01
+==================================================
+
+Imagem:
+
+atlas_visual_da_segunda_guerra_mundial.png
+
+Título:
+
+Atlas Visual da Segunda Guerra Mundial
+
+Descrição:
+
+Mapas organizados para acompanhar invasões, avanços, frentes de batalha e mudanças territoriais durante o conflito.
+
+Valor:
+
+DE R$47
+
+GRÁTIS
+
+==================================================
+BÔNUS 02
+==================================================
+
+Imagem:
+
+linha_do_tempo_da_segunda_guerra_mundial.png
+
+Título:
+
+Linha do Tempo Completa — 1933 a 1945
+
+Descrição:
+
+Os principais acontecimentos organizados em sequência para entender como cada decisão levou à próxima.
+
+Valor:
+
+DE R$37
+
+GRÁTIS
+
+==================================================
+BÔNUS 03
+==================================================
+
+Imagem:
+
+o_brasil_na_segunda_guerra_mundial.png
+
+Título:
+
+O Brasil na Segunda Guerra Mundial
+
+Descrição:
+
+Entenda a entrada do Brasil no conflito, a FEB e a participação brasileira na campanha da Itália.
+
+Valor:
+
+DE R$27
+
+GRÁTIS
+
+==================================================
+CARDS DOS BÔNUS
+==================================================
+
+Desktop:
+
+3 lado a lado.
+
+Mobile:
+
+um abaixo do outro.
+
+Card:
+
+background:
+#FFFFFF
+
+border:
+1px solid #E2DDD3
+
+border-radius:
+12px
+
+box-shadow:
+muito discreta
+
+IMAGEM:
+
+border:
+none
+
+border-radius:
+8px
+
+object-fit:
+contain
+
+width:
+100%
+
+height:
+auto
+
+==================================================
+SEÇÃO 06 — PLANOS
+==================================================
+
+Fundo:
+
+#F8F7F3
+
+Título:
+
+Escolha sua edição e comece a leitura agora mesmo.
+
+Subtexto:
+
+Tenha acesso digital e escolha a versão que melhor combina com o que você quer aprender.
+
+Desktop:
+
+2 cards lado a lado.
+
+Mobile:
+
+um abaixo do outro.
+
+==================================================
+PLANO BÁSICO
+==================================================
+
+Título:
+
+PLANO BÁSICO
+
+Preço anterior:
+
+DE R$19,90
+
+Preço:
+
+R$10,00
+
+Texto:
+
+pagamento único
+
+O QUE VOCÊ LEVA:
+
+✓ Versão essencial da Segunda Guerra Mundial em Quadrinhos
+
+✓ Acesso digital
+
+✓ Leitura pelo celular, tablet ou computador
+
+O QUE NÃO ESTÁ INCLUSO:
+
+✕ Edição completa com +250 páginas
+
+✕ Atlas Visual
+
+✕ Linha do Tempo 1933–1945
+
+✕ O Brasil na Segunda Guerra Mundial
+
+Botão:
+
+QUERO O PLANO BÁSICO
+
+ID:
+
+cta-basico
+
+href:
+
+#checkout-basico
+
+==================================================
+PLANO COMPLETO
+==================================================
+
+Dar destaque maior.
+
+Borda:
+
+2px solid #078C58
+
+Selo:
+
+★ MAIS ESCOLHIDO
+
+Fundo do selo:
+
+#078C58
+
+Título:
+
+PLANO COMPLETO
+
+Preço anterior:
+
+DE R$47,90
+
+Preço:
+
+R$27,90
+
+Texto:
+
+pagamento único
+
+VOCÊ RECEBE:
+
+✓ A Segunda Guerra Mundial em Quadrinhos — Edição Completa
+
+✓ +250 páginas ilustradas
+
+✓ História organizada em sequência
+
+✓ Leitura no celular, tablet ou computador
+
+✓ Acesso digital imediato
+
+Criar box interno:
+
+TODOS OS BÔNUS INCLUSOS
+
+✓ Atlas Visual da Segunda Guerra Mundial
+
+✓ Linha do Tempo Completa — 1933 a 1945
+
+✓ O Brasil na Segunda Guerra Mundial
+
+Botão:
+
+QUERO O PLANO COMPLETO
+
+ID:
+
+cta-completo
+
+href:
+
+#checkout-completo
+
+Fundo:
+
+#078C58
+
+Texto branco.
+
+==================================================
+SEÇÃO 07 — PROFESSOR ERASTO
+==================================================
+
+Fundo:
+
+#FFFFFF
+
+DESKTOP:
+
+FOTO À ESQUERDA.
+
+TEXTO À DIREITA.
+
+MOBILE:
+
+FOTO PRIMEIRO.
+
+TEXTO DEPOIS.
+
+Imagem:
+
+[FOTO_PROFESSOR_ERASTO]
+
+Eu adicionarei manualmente a fotografia definitiva.
+
+NÃO gerar foto.
+
+Título:
+
+Conheça o professor que criou este guia
+
+Nome:
+
+PROF. ERASTO
+
+Cor:
+
+#A32724
+
+Texto:
+
+Erasto é o professor responsável por transformar um dos períodos mais importantes — e também mais complexos — da História em uma experiência muito mais simples de acompanhar.
+
+Depois de perceber como datas, batalhas, alianças e personagens acabam sendo apresentados de forma fragmentada, surgiu a ideia de organizar a Segunda Guerra Mundial como uma única narrativa visual, seguindo os acontecimentos em ordem e mostrando como cada decisão levou à próxima.
+
+O resultado é este guia em quadrinhos: um material criado para quem quer compreender a Segunda Guerra de forma clara, visual e envolvente, sem depender de longas páginas de conteúdo difícil de conectar.
+
+Adicionar:
+
+✓ HISTÓRIA ORGANIZADA EM ORDEM CRONOLÓGICA
+
+✓ EXPLICAÇÕES VISUAIS E FÁCEIS DE ACOMPANHAR
+
+✓ CONTEÚDO PENSADO PARA FACILITAR A COMPREENSÃO
+
+IMPORTANTE:
+
+NÃO inventar:
+
+formação acadêmica
+universidade
+tempo de experiência
+títulos
+certificados
+credenciais
+
+==================================================
+SEÇÃO 08 — FAQ
+==================================================
+
+Fundo:
+
+#F8F7F3
+
+Título:
+
+Perguntas Frequentes
+
+Utilizar accordion.
+
+--------------------------------------------------
+
+Como recebo o material?
+
+Após a confirmação do pagamento, você receberá as instruções para acessar o conteúdo digital no e-mail informado durante a compra.
+
+--------------------------------------------------
+
+O material é físico ou digital?
+
+O material é 100% digital e poderá ser acessado pelo celular, tablet ou computador.
+
+--------------------------------------------------
+
+Preciso entender de História para acompanhar?
+
+Não. O objetivo do material é justamente apresentar os acontecimentos em sequência e facilitar a compreensão através de uma narrativa visual.
+
+--------------------------------------------------
+
+A HQ fala apenas sobre batalhas?
+
+Não. O conteúdo apresenta contexto histórico, alianças, personagens, decisões políticas, principais acontecimentos militares e consequências do conflito.
+
+--------------------------------------------------
+
+O Brasil aparece no material?
+
+Sim. A participação brasileira é abordada no conteúdo e o Plano Completo inclui um material complementar dedicado ao Brasil na Segunda Guerra Mundial.
+
+--------------------------------------------------
+
+Posso ler pelo celular?
+
+Sim. O material pode ser acessado pelo celular, tablet ou computador.
+
+--------------------------------------------------
+
+Preciso instalar algum programa?
+
+Não. As instruções de acesso serão enviadas após a compra.
+
+==================================================
+CTA FINAL
+==================================================
+
+Fundo:
+
+#202321
+
+Título branco:
+
+Veja a Segunda Guerra Mundial como uma única história.
+
+Subheadline:
+
+Acompanhe os acontecimentos na ordem certa e descubra como decisões, batalhas e personagens se conectaram entre 1939 e 1945.
+
+Botão:
+
+QUERO ACESSAR A HQ COMPLETA
+
+Fundo:
+
+#078C58
+
+Texto branco.
+
+ID:
+
+cta-final
+
+href:
+
+#checkout-completo
+
+==================================================
+RODAPÉ
+==================================================
+
+Fundo:
+
+#161817
+
+Texto:
+
+#AFAFAF
+
+Conteúdo:
+
+© 2026 Segunda Guerra Mundial em Quadrinhos. Todos os direitos reservados.
+
+Links editáveis:
+
+Termos de Uso
+
+Política de Privacidade
+
+Contato
+
+NÃO inventar:
+
+CNPJ
+telefone
+endereço
+e-mail
+empresa
+
+==================================================
+RESPONSIVIDADE
+==================================================
+
+Revisar especificamente:
+
+360x800
+375x812
+390x844
+393x852
+414x896
+430x932
+
+Garantir:
+
+nenhum texto sai da tela
+
+nenhuma imagem é cortada
+
+nenhuma imagem de HQ perde texto
+
+nenhum card ultrapassa viewport
+
+nenhuma seção cria scroll horizontal
+
+carrosséis funcionam por toque
+
+setas dos depoimentos funcionam
+
+dots funcionam
+
+scroll vertical continua funcionando
+
+CTA continua clicável
+
+imagem hero continua aparecendo cedo
+
+==================================================
+CARROSSEL — PREVENÇÃO DE BUGS MOBILE
+==================================================
+
+Muito importante:
+
+não utilizar CSS baseado em larguras fixas que quebre em diferentes celulares.
+
+Não utilizar:
+
+position:absolute
+
+para posicionar os slides principais.
+
+Não utilizar translate manual baseado em pixels fixos.
+
+Calcular slides através do próprio componente/carousel.
+
+Cada slide deve possuir:
+
+flex: 0 0 auto
+
+e largura responsiva controlada.
+
+Mobile conceitualmente:
+
+flex-basis:
+88% a 91%
+
+Tablet:
+
+45% a 48%
+
+Desktop:
+
+23% a 30%
+
+O viewport do carrossel deve usar:
+
+overflow: hidden
+
+mas o restante da página:
+
+overflow-x: clip
+
+ou comportamento equivalente.
+
+Não criar scroll horizontal da página inteira.
+
+==================================================
+CARROSSEL — ESTADO
+==================================================
+
+Garantir que resize da tela:
+
+recalcule corretamente os slides.
+
+Ao mudar orientação do celular:
+
+recalcular posições.
+
+Não manter translate antigo.
+
+Não deixar slides desaparecendo.
+
+Não deixar espaço branco infinito.
+
+Não deixar carrossel travado após swipe.
+
+==================================================
+CARROSSEL — ACESSIBILIDADE
+==================================================
+
+Setas devem funcionar por teclado.
+
+Utilizar aria-label.
+
+Não remover foco visível.
+
+Dots clicáveis devem ser buttons.
+
+==================================================
+PERFORMANCE
+==================================================
+
+HERO:
+
+carregamento prioritário.
+
+Outras imagens:
+
+lazy loading.
+
+Definir aspect-ratio previamente para evitar layout shift.
+
+Evitar bibliotecas pesadas.
+
+Se Embla já estiver disponível:
+
+utilizar Embla.
+
+Evitar instalar múltiplas bibliotecas de carousel simultaneamente.
+
+NÃO usar:
+
+Swiper + Embla + Slick juntos.
+
+Escolher UMA solução.
+
+==================================================
+SEO
+==================================================
+
+TITLE:
+
+Segunda Guerra Mundial em Quadrinhos | História Completa Ilustrada
+
+META DESCRIPTION:
+
+Acompanhe os principais acontecimentos da Segunda Guerra Mundial em uma narrativa visual ilustrada e organizada em ordem cronológica.
+
+Utilizar apenas um H1.
+
+Estrutura correta de H2 e H3.
+
+==================================================
+VALIDAÇÃO FINAL OBRIGATÓRIA
+==================================================
+
+Antes de considerar a página concluída, conferir:
+
+1. Hero usa somente:
+a_segunda_guerra_em_quadrinhos.png
+
+2. Prévia possui exatamente 6 imagens.
+
+3. Ordem da prévia está correta.
+
+4. Carrossel HQ está em loop infinito.
+
+5. Movimento automático é da direita para esquerda.
+
+6. Swipe funciona no celular.
+
+7. Drag funciona no desktop.
+
+8. Scroll vertical mobile NÃO está bloqueado.
+
+9. Carrossel não cria scroll horizontal na página.
+
+10. Depoimentos possuem seta esquerda funcional.
+
+11. Depoimentos possuem seta direita funcional.
+
+12. Swipe dos depoimentos funciona no mobile.
+
+13. Dots dos depoimentos funcionam.
+
+14. Atlas está no bônus correto.
+
+15. Linha do Tempo está no bônus correto.
+
+16. Brasil está no bônus correto.
+
+17. Nenhuma imagem possui moldura estranha.
+
+18. Todas possuem cantos levemente arredondados.
+
+19. Nenhuma imagem está cortada.
+
+20. Nenhuma imagem está deformada.
+
+21. Nenhuma imagem foi utilizada no lugar errado.
+
+22. Nenhuma imagem foi duplicada acidentalmente.
+
+23. Não existem imagens quebradas.
+
+24. Não existem placeholders visíveis onde a imagem definitiva já estiver disponível.
+
+25. Primeira dobra continua compacta.
+
+26. CTA do hero continua aparecendo cedo.
+
+27. Página está perfeita em 390px de largura.
+
+28. Página está perfeita em desktop.
+
+==================================================
+REGRA FINAL
+==================================================
+
+NÃO improvise.
+
+NÃO altere a ordem das imagens.
+
+NÃO gere imagens.
+
+NÃO substitua arquivos ausentes por arquivos parecidos.
+
+NÃO reescreva a copy.
+
+NÃO crie depoimentos falsos.
+
+NÃO invente autoridade.
+
+NÃO adicione seções que não foram solicitadas.
+
+A prioridade é:
+
+CONVERSÃO
++
+MOBILE
++
+ESTABILIDADE
++
+LEITURA
++
+VELOCIDADE
++
+CARROSSEL FUNCIONAL
+
+Quero uma página com aparência profissional, histórica e premium, funcionando perfeitamente tanto no desktop quanto no celular.
+
+Crie agora a landing page completa seguindo integralmente todas estas especificações.
